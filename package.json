@@ -1,0 +1,24 @@
+{
+  "name": "ptut-library-management-system",
+  "version": "1.0.0",
+  "description": "Library Management System for Punjab Tianjin University of Technology (PTUT) Department of Software Engineering Technology Project 1 (Lab)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "library-management-system",
+    "ptut",
+    "software-engineering",
+    "php",
+    "mysql",
+    "bootstrap",
+    "xampp"
+  ],
+  "author": "Muhammad Arshad (24-ST-072)",
+  "contributors": [
+    "Dr. Zaigham Mushtaq (Project Supervisor)"
+  ],
+  "license": "MIT"
+}
